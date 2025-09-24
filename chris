@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emagreça com Saúde - E-book</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        line-height: 1.6;
+        background-color: #f5f7fa;
+        color: #333;
+    }
+    header {
+        background-color: #117864;
+        color: white;
+        padding: 50px 20px;
+        text-align: center;
+    }
+    header h1 {
+        margin: 0 0 10px 0;
+        font-size: 2.2em;
+    }
+    header p {
+        font-size: 1.2em;
+    }
+    section {
+        max-width: 800px;
+        margin: 40px auto;
+        padding: 0 20px;
+    }
+    h2 {
+        color: #1F618D;
+        margin-top: 30px;
+    }
+    ul {
+        list-style-type: none;
+        padding: 0;
+    }
+    ul li {
+        background-color: #eaf4f1;
+        margin: 10px 0;
+        padding: 10px 15px;
+        border-left: 5px solid #117864;
+    }
+    .cta-button {
+        display: inline-block;
+        background-color: #117864;
+        color: white;
+        padding: 15px 30px;
+        text-decoration: none;
+        font-size: 1.2em;
+        border-radius: 10px;
+        margin: 20px 0;
+        transition: background-color 0.3s;
+    }
+    .cta-button:hover {
+        background-color: #0e5e52;
+    }
+    .ebook-image {
+        max-width: 100%;
+        height: auto;
+        margin: 20px 0;
+        border-radius: 10px;
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    }
+    footer {
+        background-color: #2E4053;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+    }
+    @media (max-width: 600px) {
+        header h1 {
+            font-size: 1.8em;
+        }
+        .cta-button {
+            font-size: 1em;
+            padding: 12px 20px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Emagreça com Saúde</h1>
+    <p>Descubra os riscos do Ozempic e Mounjaro e aprenda a emagrecer naturalmente!</p>
+</header>
+
+<section>
+    <img src="ebook-capa.jpg" alt="Capa do E-book" class="ebook-image">
+
+    <h2>O que você vai aprender:</h2>
+    <ul>
+        <li>Principais efeitos colaterais do Ozempic e Mounjaro.</li>
+        <li>Formas naturais e seguras de emagrecer.</li>
+        <li>Dicas práticas de alimentação e exercícios.</li>
+        <li>Estratégias para emagrecimento sustentável.</li>
+    </ul>
+
+    <h2>Por que esse e-book é para você?</h2>
+    <p>Se você quer resultados de verdade sem colocar sua saúde em risco, este guia é perfeito. Ele traz informações claras, rápidas e aplicáveis no seu dia a dia.</p>
+
+    <a href="https://pay.kiwify.com.br/seu-ebook123" class="cta-button">Quero emagrecer com saúde!</a>
+
+    <h2>Garanta agora o seu!</h2>
+    <p>Acesse imediatamente e transforme seus hábitos para emagrecer com saúde e segurança.</p>
+</section>
+
+<footer>
+    &copy; 2025 Emagreça com Saúde. Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
